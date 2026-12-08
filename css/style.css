@@ -23,7 +23,7 @@ html {
 :root{
 --café: #2B120D;
 --amarillo: #E09F3E;
---azul: #335C67;
+--azul: #33658a;
 --beige: #FFF3B0;
 --vino: #6B0B0C;
 
@@ -158,4 +158,119 @@ button {
   font-size: 11px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
+}
+
+/* Sección del carrusel para las imagenes */
+.carousel-section {
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.carousel-section h2{
+  font-size: 80px;
+  color:var(--vino);
+  font-family:
+  font-weight: 1000px;
+}
+
+.carousel {
+  position: relative;
+  max-width: 1800px;
+  margin: 1.5rem auto 0;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 9px 30px #d1d175;
+  background-color: #1e1f1d0a;
+}
+
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+
+.carousel-slide {
+  min-width: 100%;
+  position: relative;
+}
+
+
+.carousel-slide img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+}
+
+
+.carousel-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0.8rem;
+  background: #99992c;
+  color: #ffffff;
+  font-weight: 1000;
+  text-align: center;
+  line-height: 1.7;
+}
+
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(224, 219, 219, 0.8);
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #333;
+  transition: background 0.3s ease;
+}
+
+
+.carousel-btn:hover {
+  background: #ffffff;
+  color: #1e1f1d;
+}
+
+
+.carousel-btn.prev {
+  left: 12px;
+}
+
+
+.carousel-btn.next {
+  right: 12px;
+}
+
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 0.8rem;
+}
+
+
+.carousel-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+  transition: background 0.3s ease;
+}
+
+
+.carousel-dot.active {
+  background:rgba(23, 22, 22, 0.2);
 }
