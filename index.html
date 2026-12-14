@@ -35,15 +35,15 @@
 
 <!--BOTÓN PARA EL CARRO DE COMPRAS-->
    <div class="carro-box">
-      <a class="cart-trigger" aria-label="carro-fav">
+      <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
           <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
           <span class="cart-trigger__count" id="cart-count">0</span>
-                 <!-- boton para los favoritos -->
-    <button class="favoritos" id="favoritos" type="button" aria-label="lista de favoritos">
+      </button>
+      <!-- boton para los favoritos -->
+      <button class="favoritos" id="favoritos" type="button" aria-label="lista de favoritos">
           <i class="fa-solid fa-heart" aria-hidden="true"></i>
-        </button>
-       </a>
-</div>
+      </button>
+    </div>
 
 
     <!-- Botón del menú para pantallas pequeñas -->
@@ -56,7 +56,7 @@
   <!-- Menú desplegable móvil. En escritorio se utiliza la navegación superior. -->
   <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
     <a href="#papermoon">Inicio</a>
-    <a href="#menu">Menú</a>
+    <a href="#MENU">Menú</a>
     <a href="#contacto">Contacto</a>
   </nav>
 
@@ -67,7 +67,7 @@
 
   <main id="inicio-hero">
   <!-- Inicio de la sección del carrusel -->
-<section id="menu" class="carousel-section container">
+<section id="inicio" class="carousel-section container">
       <h2>Nuestro menú</h2>
 
 
@@ -91,18 +91,18 @@
             <img src="img/HERO3.jpg" alt="Opciones de menú">
             <p class="carousel-caption">Pide en línea, consume en casa</p>
           </div>
-    
+        </div>
 
         <button class="carousel-btn prev" id="carouselPrev" aria-label="Anterior">&#10094;</button>
         <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente">&#10095;</button>
 
 
         <div class="carousel-dots" id="carouselDots"></div>
-     
+      </div>
     </section>
 
 <!--SECCIÓN DE LOS PRODUCTOS-->    
-<section id="menu" class="menu-papermoon">
+<section id="MENU" class="menu-papermoon">
 <div class="container">
         <div class="section-menupapermoon">
       
@@ -111,7 +111,7 @@
         </div>
 <!--CONTAINER DE LOS ALIMENTOS-->    
 <div class="category-bar" role="tablist" aria-label="Categorías de productos">
-        <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
+        <button class="category-pill is-active" type="button" data-category="Todos" role="tab" aria-selected="true">
           <i class="fa-solid fa-utensils" aria-hidden="true"></i> Todos
         </button>
         <button class="category-pill" type="button" data-category="Postres" role="tab" aria-selected="false">
@@ -125,12 +125,29 @@
         </button>
       </div>
 
+      <div class="latona-grid" id="latona-grid"></div>
 
-
+  </div>
 </section>
 
 
 <!--CARRITO DE COMPRAS-->
+<div class="cart-backdrop" id="cart-backdrop" hidden></div>
+<aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-label="Carro de compras">
+  <div class="cart-drawer__header">
+    <h2>Mi carro</h2>
+    <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carro">&times;</button>
+  </div>
+  <div class="cart-items" id="cart-items"></div>
+  <div class="cart-drawer__footer">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <strong id="cart-total">$0 MXN</strong>
+    </div>
+    <button class="cart-clear" id="cart-clear" type="button">Vaciar carro</button>
+    <button class="cart-checkout" id="cart-checkout" type="button">Registrar compra</button>
+  </div>
+</aside>
 
 <!--PROMOCIONES-->    
 
@@ -156,7 +173,7 @@
         <h4>QUIÉNES SOMOS</h4>
         <ul>
           <li><a href="#nosotros">Nosotros</a></li> <!--pendiente enlazarlo-->
-          <li><a href="https://maps.app.goo.gl/5qdDYbNkRjGaq2QG9" target="_blank" rel="noopener noreferrer"
+          <li><a href="https://maps.app.goo.gl/5qdDYbNkRjGaq2QG9" target="_blank" rel="noopener noreferrer">Ubicación</a></li>
         </ul>
       </div>
     </div>
@@ -176,8 +193,6 @@
    <div class="footer-bottom">
       <div class="container">&copy; <span id="anio"></span> PAPER MOON </div>
     </div>
-
-  </div>
   </footer>
   <!--Enlace externo del js para iconos-->
 <script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
